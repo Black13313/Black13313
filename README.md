@@ -1,207 +1,329 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071710,100:10B981&height=220&section=header&text=Phonepaseuth%20Keodouangchit&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Technology%20Founder%20%7C%20Software%20Engineer&descAlignY=62&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071710,50:065F46,100:10B981&height=240&section=header&text=Phonepaseuth%20Keodouangchit&fontSize=34&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Technology%20Founder%20%7C%20Software%20Engineer&descAlignY=60&descSize=17" width="100%" />
 
 <a href="https://github.com/Black13313">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=10B981&center=true&vCenter=true&width=650&lines=Founder+of+WENOVA+CO.%2C+LTD.;Full-Stack+Software+Engineer;DevOps+%26+Cloud+Infrastructure;Software+Architecture+%26+Telecommunications;Building+Technology+for+a+Connected+Future" alt="Professional introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=10B981&center=true&vCenter=true&width=700&lines=Founder+of+WENOVA+CO.%2C+LTD.;Full-Stack+Software+Engineer;DevOps+%26+Cloud+Infrastructure;Software+Architecture+%26+Telecommunications;Building+Technology+for+a+Connected+Future" alt="Professional Introduction" />
 </a>
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Black13313)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/phonepaseuth-keodouangchit-662137330/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:black13131303@gmail.com)
-[![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/Black13032006/)
+**Technology Entrepreneur · Software Engineer · Infrastructure Engineer**
 
-<img src="https://komarev.com/ghpvc/?username=Black13313&style=flat-square&color=10B981&label=Profile+Views" alt="Profile views" />
+**Vientiane Capital, Lao PDR**
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Black13313)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/phonepaseuth-keodouangchit-662137330/)
+[![Email](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:black13131303@gmail.com)
+[![Facebook](https://img.shields.io/badge/FACEBOOK-0866FF?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/Black13032006/)
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=Black13313&style=for-the-badge&color=059669&label=PROFILE+VIEWS" alt="Profile Views" />
+
+<img src="https://img.shields.io/github/followers/Black13313?style=for-the-badge&color=059669&logo=github&label=FOLLOWERS" alt="GitHub Followers" />
 
 </div>
 
 ---
 
-## About Me
+## 01 / About Me
 
-I am a technology entrepreneur, full-stack software engineer,
-and the founder of **WENOVA CO., LTD.**, a technology company
-based in Vientiane Capital, Lao PDR.
+I am **Phonepaseuth Keodouangchit**, a technology entrepreneur,
+full-stack software engineer, and founder of **WENOVA CO., LTD.**,
+a technology company based in Vientiane Capital, Lao PDR.
 
-My work focuses on building reliable, scalable, and secure
-digital solutions that address real-world business challenges.
+My work focuses on designing and developing secure, scalable,
+and reliable digital systems that address real-world business
+challenges.
 
-I combine software engineering, infrastructure management,
-product development, and business strategy to transform
-ideas into sustainable technology products.
+I combine software engineering, cloud infrastructure,
+telecommunications, product development, and business strategy
+to transform complex ideas into sustainable technology solutions.
 
-- **Position:** Founder — WENOVA CO., LTD.
-- **Location:** Vientiane Capital, Lao PDR
-- **Specialization:** Software Engineering & DevOps
-- **Industry:** Software, Telecommunications & Digital Services
-- **Focus:** Scalability, Security, Reliability & Automation
-- **Vision:** Building sustainable technology solutions for
-  local and international markets.
+I believe technology should not only solve problems,
+but also create opportunities, improve operational efficiency,
+and deliver meaningful long-term value.
+
+<table>
+  <tr>
+    <td><strong>Position</strong></td>
+    <td>Founder — WENOVA CO., LTD.</td>
+  </tr>
+  <tr>
+    <td><strong>Location</strong></td>
+    <td>Vientiane Capital, Lao PDR</td>
+  </tr>
+  <tr>
+    <td><strong>Specialization</strong></td>
+    <td>Software Engineering & DevOps</td>
+  </tr>
+  <tr>
+    <td><strong>Industry</strong></td>
+    <td>Software, Telecommunications & Digital Services</td>
+  </tr>
+  <tr>
+    <td><strong>Focus</strong></td>
+    <td>Scalability, Security, Reliability & Automation</td>
+  </tr>
+  <tr>
+    <td><strong>Vision</strong></td>
+    <td>Building sustainable technology for local and international markets</td>
+  </tr>
+</table>
 
 ---
 
-## Core Expertise
+## 02 / Core Expertise
 
-| Domain | Expertise |
-| :--- | :--- |
-| Software Engineering | Full-stack web and mobile applications |
-| Software Architecture | REST APIs, system design and modular architecture |
-| DevOps Engineering | Linux servers, Nginx, PM2 and deployment |
-| Cloud Infrastructure | VPS management, DNS and cloud services |
-| Cybersecurity | Access control, API security and bot protection |
-| Database Engineering | Database design, backups and optimization |
-| Telecommunications | SMS gateways, OTP and messaging platforms |
-| Product Development | Product strategy, UI/UX and digital solutions |
-| Business Leadership | Technology management and digital transformation |
+<table>
+  <tr>
+    <th width="30%">Domain</th>
+    <th width="70%">Professional Expertise</th>
+  </tr>
+  <tr>
+    <td><strong>Software Engineering</strong></td>
+    <td>Full-stack web applications, mobile applications and enterprise systems</td>
+  </tr>
+  <tr>
+    <td><strong>Software Architecture</strong></td>
+    <td>REST APIs, modular architecture, scalable systems and API integration</td>
+  </tr>
+  <tr>
+    <td><strong>DevOps Engineering</strong></td>
+    <td>Linux servers, deployment, reverse proxies and process management</td>
+  </tr>
+  <tr>
+    <td><strong>Cloud Infrastructure</strong></td>
+    <td>VPS management, DNS, SSL/TLS and infrastructure operations</td>
+  </tr>
+  <tr>
+    <td><strong>Cybersecurity</strong></td>
+    <td>API security, access control, bot protection and infrastructure hardening</td>
+  </tr>
+  <tr>
+    <td><strong>Database Engineering</strong></td>
+    <td>Database architecture, SQL, backups and recovery</td>
+  </tr>
+  <tr>
+    <td><strong>Telecommunications</strong></td>
+    <td>SMS gateways, OTP authentication and messaging infrastructure</td>
+  </tr>
+  <tr>
+    <td><strong>Product Development</strong></td>
+    <td>Product strategy, UI/UX design and digital business solutions</td>
+  </tr>
+  <tr>
+    <td><strong>Business Leadership</strong></td>
+    <td>Technology strategy, team management and digital transformation</td>
+  </tr>
+</table>
 
 ---
 
-## Technology Stack
-
-### Frontend Development
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vue,nuxtjs,react,flutter,ts,js,html,css,tailwind,bootstrap,pinia&perline=11" alt="Frontend technologies" />
-</p>
+## 03 / Technology Stack
 
 <div align="center">
 
-Vue.js · Nuxt.js · React · Flutter · TypeScript  
-JavaScript · Tailwind CSS · Bootstrap · Pinia  
-Chart.js · Ant Design Vue · DaisyUI · XML
+### Frontend Engineering
 
-</div>
+<img src="https://skillicons.dev/icons?i=vue,nuxtjs,react,flutter,dart,ts,js,html,css,tailwind,bootstrap,pinia&perline=12&theme=dark" alt="Frontend Technologies" />
 
-### Backend & API Development
+<br/><br/>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,php,java&perline=10" alt="Backend technologies" />
-</p>
+`Vue.js` `Nuxt.js` `React` `Flutter` `Dart`
 
-<div align="center">
+`TypeScript` `JavaScript` `HTML5` `CSS3`
 
-Node.js · NestJS · Express.js · PHP · Java  
-REST APIs · WebSocket · Socket.IO · API Integration
+`Tailwind CSS` `Bootstrap` `Pinia`
 
-</div>
+`Chart.js` `Ant Design Vue` `DaisyUI` `XML`
 
-### Database & Data Management
+<br/>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis&perline=10" alt="Database technologies" />
-</p>
+### Backend & API Engineering
 
-<div align="center">
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,php,java&perline=8&theme=dark" alt="Backend Technologies" />
 
-MySQL · PostgreSQL · MongoDB · Redis  
-Database Architecture · SQL · Backup & Recovery
+<br/><br/>
 
-</div>
+`Node.js` `NestJS` `Express.js` `PHP` `Java`
+
+`REST API` `WebSocket` `Socket.IO`
+
+`API Integration` `Authentication` `Authorization`
+
+<br/>
+
+### Database & Data Engineering
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis&perline=8&theme=dark" alt="Database Technologies" />
+
+<br/><br/>
+
+`MySQL` `PostgreSQL` `MongoDB` `Redis`
+
+`SQL` `Database Architecture`
+
+`Backup & Recovery` `Data Optimization`
+
+<br/>
 
 ### DevOps & Cloud Infrastructure
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,nginx,cloudflare,bash,git,github&perline=10" alt="Infrastructure technologies" />
-</p>
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,nginx,cloudflare,bash,git,github,githubactions&perline=8&theme=dark" alt="DevOps Technologies" />
 
-<div align="center">
+<br/><br/>
 
-Linux · Ubuntu Server · Nginx · PM2  
-Cloudflare · VPS · DNS · SSL/TLS  
-Reverse Proxy · Server Monitoring · Automation  
-Infrastructure Security · Disaster Recovery
+`Linux` `Ubuntu Server` `Nginx` `PM2`
 
-</div>
+`Cloudflare` `VPS` `DNS` `SSL/TLS`
+
+`Reverse Proxy` `Server Monitoring`
+
+`CI/CD` `Infrastructure Automation`
+
+`Infrastructure Security` `Disaster Recovery`
+
+<br/>
 
 ### UI/UX & Product Design
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=figma" alt="Design technologies" />
-</p>
+<img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Design Technologies" />
 
-<div align="center">
+<br/><br/>
 
-Figma · ProtoPie · Canva  
-UI/UX Design · Wireframing · Prototyping  
-Responsive Design · Design Systems
+![Figma](https://img.shields.io/badge/Figma-1F2937?style=flat-square&logo=figma&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-1F2937?style=flat-square&logo=canva&logoColor=white)
+![ProtoPie](https://img.shields.io/badge/ProtoPie-1F2937?style=flat-square)
+
+`UI/UX Design` `Wireframing` `Prototyping`
+
+`Responsive Design` `Design Systems`
 
 </div>
 
 ---
 
-## Professional Experience
+## 04 / Professional Experience
 
 ### WENOVA CO., LTD.
 
-**Founder | Software Engineer | Technology Entrepreneur**
+**Founder · Software Engineer · Technology Entrepreneur**
 
 Vientiane Capital, Lao PDR
 
-Developing and delivering technology solutions across
-multiple industries, with a focus on software innovation,
-telecommunications, digital infrastructure, and business
-automation.
+WENOVA is a technology company focused on developing software,
+telecommunications services, digital infrastructure,
+and business automation solutions.
 
-**Key responsibilities:**
+Our mission is to create reliable technology that supports
+business growth, operational efficiency, and digital transformation.
 
+#### Key Responsibilities
+
+- Technology strategy and business development
 - Software architecture and engineering
-- Technology strategy and product development
+- Enterprise software development
+- Web and mobile application development
 - Cloud infrastructure and server management
 - Telecommunications and messaging services
-- Enterprise software development
-- Data protection and system reliability
+- Cybersecurity and data protection
+- Database management and disaster recovery
 - Technical team and project management
-- Business development and technology partnerships
+- Product development and technology partnerships
 
 ---
 
-## Products & Initiatives
+## 05 / Products & Initiatives
 
-### Wenova Link
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
-A telecommunications and messaging platform designed
-to support businesses with reliable SMS communication
-and authentication services.
+<h3>Wenova Link</h3>
+
+<img src="https://img.shields.io/badge/TELECOMMUNICATIONS-059669?style=flat-square" />
+
+A telecommunications and messaging platform
+designed to support businesses with reliable
+communication and authentication services.
 
 - SMS Gateway & API
 - OTP Authentication
 - Business Messaging
-- International SMS Solutions
+- International SMS
 - Developer Integration
 - Messaging Infrastructure
 
-[Explore Wenova Link](https://wenovalink.com/)
+<a href="https://wenovalink.com/">
+  <img src="https://img.shields.io/badge/EXPLORE_PLATFORM-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
 
-### WeDriver
+</td>
+<td width="50%" valign="top">
 
-A digital mobility platform focused on connecting
-passengers and drivers through technology.
+<h3>WeDriver</h3>
+
+<img src="https://img.shields.io/badge/DIGITAL_MOBILITY-059669?style=flat-square" />
+
+A digital mobility platform focused on
+connecting passengers and drivers through
+modern transportation technology.
 
 - Ride-Hailing Platform
-- Real-Time Communication
 - Driver & Passenger Applications
+- Real-Time Communication
 - Location-Based Services
 - Transportation Management
+- Digital Mobility Infrastructure
 
-### Enterprise Software Solutions
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-Development of customized digital solutions for
-businesses and organizations.
+<h3>Enterprise Software</h3>
 
-- Enterprise Resource Planning (ERP)
-- Customer Relationship Management (CRM)
-- Point of Sale (POS)
-- Financial Management Systems
-- Logistics & Transportation Systems
+<img src="https://img.shields.io/badge/ENTERPRISE_SOLUTIONS-059669?style=flat-square" />
+
+Customized software solutions designed
+for businesses and organizations.
+
+- ERP Systems
+- CRM Systems
+- POS Systems
+- Financial Management
+- Logistics & Transportation
 - Business Process Automation
-- Web & Mobile Applications
+
+</td>
+<td width="50%" valign="top">
+
+<h3>Digital Infrastructure</h3>
+
+<img src="https://img.shields.io/badge/INFRASTRUCTURE-059669?style=flat-square" />
+
+Reliable digital infrastructure supporting
+business applications and technology services.
+
+- Cloud & VPS Management
+- API Infrastructure
+- Domain & DNS Management
+- Database Infrastructure
+- Backup & Disaster Recovery
+- Security & Monitoring
+
+</td>
+</tr>
+</table>
 
 ---
 
-## Engineering Principles
+## 06 / Engineering Principles
 
 ```yaml
 Engineering:
@@ -209,65 +331,97 @@ Engineering:
   development: Clean and modular code
   security: Security by design
   infrastructure: Reliable and resilient
+  database: Structured and recoverable
   operations: Automated where practical
+  performance: Optimized and monitored
   quality: Continuous improvement
   business: Technology with measurable value
+  vision: Sustainable innovation
 ```
-
----
-
-## GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Black13313&show_icons=true&theme=github_dark&hide_border=true&title_color=10B981&icon_color=10B981&include_all_commits=true" alt="GitHub statistics" />
+![Scalability](https://img.shields.io/badge/SCALABILITY-059669?style=for-the-badge)
+![Security](https://img.shields.io/badge/SECURITY-047857?style=for-the-badge)
+![Reliability](https://img.shields.io/badge/RELIABILITY-065F46?style=for-the-badge)
+![Automation](https://img.shields.io/badge/AUTOMATION-064E3B?style=for-the-badge)
 
-<img width="49%" src="https://streak-stats.demolab.com?user=Black13313&theme=github-dark-blue&hide_border=true&ring=10B981&fire=10B981&currStreakLabel=10B981" alt="GitHub contribution streak" />
+</div>
+
+---
+
+## 07 / GitHub Analytics
+
+<div align="center">
+
+<img width="98%" src="https://streak-stats.demolab.com?user=Black13313&theme=github-dark-blue&hide_border=true&background=0D1117&ring=10B981&fire=10B981&currStreakLabel=10B981&currStreakNum=FFFFFF&sideNums=10B981&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="GitHub Contribution Streak" />
 
 <br/><br/>
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Black13313&layout=compact&theme=github_dark&hide_border=true&title_color=10B981&langs_count=8" alt="Top repository languages" />
+<img width="49%" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Statistics" />
+<img width="49%" src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="GitHub Productive Time" />
+
+<br/><br/>
+
+<img width="49%" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repository Languages" />
+<img width="49%" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most Commit Languages" />
 
 </div>
 
 ---
 
-## Contribution Activity
+## 08 / Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Black13313&bg_color=0d1117&color=10b981&line=10b981&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub contribution graph" />
+<img width="98%" src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="GitHub Contribution Activity" />
+
+<br/>
+
+<a href="https://github.com/Black13313?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-10B981?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
 
 ---
 
-## Current Focus
+## 09 / Current Focus
 
 - Building scalable telecommunications infrastructure
 - Developing enterprise-grade software solutions
-- Improving cybersecurity and infrastructure reliability
+- Strengthening cybersecurity and infrastructure reliability
+- Improving database security and disaster recovery
 - Automating business and operational workflows
+- Developing sustainable digital products
 - Expanding technology services into international markets
 - Building sustainable and system-driven businesses
 
 ---
 
-## Professional Philosophy
+## 10 / Professional Philosophy
 
 <div align="center">
 
 ### Build with Purpose. Engineer with Precision.
 
-*Technology is not just about writing code.
-It is about solving problems, creating opportunities,
-and building systems that deliver long-term value.*
+<br/>
+
+*Technology is not just about writing code.*
+
+*It is about solving problems, creating opportunities,*
+
+*and building systems that deliver long-term value.*
+
+<br/>
+
+**Think Strategically. Build Securely. Scale Sustainably.**
 
 </div>
 
 ---
 
-## Let's Connect
+## 11 / Let's Connect
 
 I welcome opportunities for technology partnerships,
 software development, business collaboration,
@@ -275,19 +429,30 @@ and innovative digital projects.
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Business_Inquiries-10B981?style=for-the-badge&logo=gmail&logoColor=white)](mailto:black13131303@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/Professional_Network-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/phonepaseuth-keodouangchit-662137330/)
+<br/>
 
-**Phonepaseuth Keodouangchit**
+[![Business Inquiries](https://img.shields.io/badge/BUSINESS_INQUIRIES-10B981?style=for-the-badge&logo=gmail&logoColor=white)](mailto:black13131303@gmail.com)
 
-Founder — WENOVA CO., LTD.
+[![Professional Network](https://img.shields.io/badge/PROFESSIONAL_NETWORK-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/phonepaseuth-keodouangchit-662137330/)
+
+[![GitHub](https://img.shields.io/badge/OPEN_SOURCE_%26_ENGINEERING-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Black13313)
+
+<br/>
+
+---
+
+### Phonepaseuth Keodouangchit
+
+**Founder — WENOVA CO., LTD.**
+
+Software Engineering · Telecommunications · Digital Infrastructure
 
 Vientiane Capital, Lao PDR
 
 <br/>
 
-**Engineering Today. Innovating Tomorrow.**
+**ENGINEERING TODAY. INNOVATING TOMORROW.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071710,100:10B981&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071710,50:065F46,100:10B981&height=130&section=footer" width="100%" />
 
 </div>
