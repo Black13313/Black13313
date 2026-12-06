@@ -1,10 +1,9 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071710,50:065F46,100:10B981&height=240&section=header&text=Phonepaseuth%20Keodouangchit&fontSize=34&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Technology%20Founder%20%7C%20Software%20Engineer&descAlignY=60&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:7F1D1D,100:EF4444&height=240&section=header&text=Phonepaseuth%20Keodouangchit&fontSize=34&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Technology%20Founder%20%7C%20Software%20Engineer&descAlignY=60&descSize=17" width="100%" />
 
 <a href="https://github.com/Black13313">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=10B981&center=true&vCenter=true&width=700&lines=Founder+of+WENOVA+CO.%2C+LTD.;Full-Stack+Software+Engineer;DevOps+%26+Cloud+Infrastructure;Software+Architecture+%26+Telecommunications;Building+Technology+for+a+Connected+Future" alt="Professional Introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=EF4444&center=true&vCenter=true&width=700&lines=Founder+of+WENOVA+CO.%2C+LTD.;Full-Stack+Software+Engineer;DevOps+%26+Cloud+Infrastructure;Software+Architecture+%26+Telecommunications;Building+Technology+for+a+Connected+Future" alt="Professional Introduction" />
 </a>
 
 <br/>
@@ -22,9 +21,9 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Black13313&style=for-the-badge&color=059669&label=PROFILE+VIEWS" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=Black13313&style=for-the-badge&color=DC2626&label=PROFILE+VIEWS" alt="Profile Views" />
 
-<img src="https://img.shields.io/github/followers/Black13313?style=for-the-badge&color=059669&logo=github&label=FOLLOWERS" alt="GitHub Followers" />
+<img src="https://img.shields.io/github/followers/Black13313?style=for-the-badge&color=DC2626&logo=github&label=FOLLOWERS" alt="GitHub Followers" />
 
 </div>
 
@@ -196,9 +195,9 @@ and deliver meaningful long-term value.
 
 <br/><br/>
 
-![Figma](https://img.shields.io/badge/Figma-1F2937?style=flat-square&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-1F2937?style=flat-square&logo=canva&logoColor=white)
-![ProtoPie](https://img.shields.io/badge/ProtoPie-1F2937?style=flat-square)
+![Figma](https://img.shields.io/badge/Figma-27272A?style=flat-square&logo=figma&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-27272A?style=flat-square&logo=canva&logoColor=white)
+![ProtoPie](https://img.shields.io/badge/ProtoPie-27272A?style=flat-square)
 
 `UI/UX Design` `Wireframing` `Prototyping`
 
@@ -246,7 +245,7 @@ business growth, operational efficiency, and digital transformation.
 
 <h3>Wenova Link</h3>
 
-<img src="https://img.shields.io/badge/TELECOMMUNICATIONS-059669?style=flat-square" />
+<img src="https://img.shields.io/badge/TELECOMMUNICATIONS-DC2626?style=flat-square" />
 
 A telecommunications and messaging platform
 designed to support businesses with reliable
@@ -260,7 +259,7 @@ communication and authentication services.
 - Messaging Infrastructure
 
 <a href="https://wenovalink.com/">
-  <img src="https://img.shields.io/badge/EXPLORE_PLATFORM-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <img src="https://img.shields.io/badge/EXPLORE_PLATFORM-EF4444?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
 </td>
@@ -268,7 +267,7 @@ communication and authentication services.
 
 <h3>WeDriver</h3>
 
-<img src="https://img.shields.io/badge/DIGITAL_MOBILITY-059669?style=flat-square" />
+<img src="https://img.shields.io/badge/DIGITAL_MOBILITY-DC2626?style=flat-square" />
 
 A digital mobility platform focused on
 connecting passengers and drivers through
@@ -288,7 +287,7 @@ modern transportation technology.
 
 <h3>Enterprise Software</h3>
 
-<img src="https://img.shields.io/badge/ENTERPRISE_SOLUTIONS-059669?style=flat-square" />
+<img src="https://img.shields.io/badge/ENTERPRISE_SOLUTIONS-DC2626?style=flat-square" />
 
 Customized software solutions designed
 for businesses and organizations.
@@ -305,7 +304,7 @@ for businesses and organizations.
 
 <h3>Digital Infrastructure</h3>
 
-<img src="https://img.shields.io/badge/INFRASTRUCTURE-059669?style=flat-square" />
+<img src="https://img.shields.io/badge/INFRASTRUCTURE-DC2626?style=flat-square" />
 
 Reliable digital infrastructure supporting
 business applications and technology services.
@@ -341,10 +340,10 @@ Engineering:
 
 <div align="center">
 
-![Scalability](https://img.shields.io/badge/SCALABILITY-059669?style=for-the-badge)
-![Security](https://img.shields.io/badge/SECURITY-047857?style=for-the-badge)
-![Reliability](https://img.shields.io/badge/RELIABILITY-065F46?style=for-the-badge)
-![Automation](https://img.shields.io/badge/AUTOMATION-064E3B?style=for-the-badge)
+![Scalability](https://img.shields.io/badge/SCALABILITY-DC2626?style=for-the-badge)
+![Security](https://img.shields.io/badge/SECURITY-B91C1C?style=for-the-badge)
+![Reliability](https://img.shields.io/badge/RELIABILITY-7F1D1D?style=for-the-badge)
+![Automation](https://img.shields.io/badge/AUTOMATION-991B1B?style=for-the-badge)
 
 </div>
 
@@ -354,7 +353,7 @@ Engineering:
 
 <div align="center">
 
-<img width="98%" src="https://streak-stats.demolab.com?user=Black13313&theme=github-dark-blue&hide_border=true&background=0D1117&ring=10B981&fire=10B981&currStreakLabel=10B981&currStreakNum=FFFFFF&sideNums=10B981&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="GitHub Contribution Streak" />
+<img width="98%" src="https://streak-stats.demolab.com?user=Black13313&theme=github-dark&hide_border=true&background=0D1117&ring=EF4444&fire=EF4444&currStreakLabel=EF4444&currStreakNum=FFFFFF&sideNums=EF4444&sideLabels=C9D1D9&dates=8B949E&stroke=30363D&border=30363D" alt="GitHub Contribution Streak" />
 
 <br/><br/>
 
@@ -379,7 +378,7 @@ Engineering:
 <br/>
 
 <a href="https://github.com/Black13313?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-10B981?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-EF4444?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
@@ -431,7 +430,7 @@ and innovative digital projects.
 
 <br/>
 
-[![Business Inquiries](https://img.shields.io/badge/BUSINESS_INQUIRIES-10B981?style=for-the-badge&logo=gmail&logoColor=white)](mailto:black13131303@gmail.com)
+[![Business Inquiries](https://img.shields.io/badge/BUSINESS_INQUIRIES-EF4444?style=for-the-badge&logo=gmail&logoColor=white)](mailto:black13131303@gmail.com)
 
 [![Professional Network](https://img.shields.io/badge/PROFESSIONAL_NETWORK-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/phonepaseuth-keodouangchit-662137330/)
 
@@ -453,6 +452,6 @@ Vientiane Capital, Lao PDR
 
 **ENGINEERING TODAY. INNOVATING TOMORROW.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071710,50:065F46,100:10B981&height=130&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:7F1D1D,100:EF4444&height=130&section=footer" width="100%" />
 
 </div>
