@@ -283,6 +283,25 @@ modern transportation technology.
 </td>
 </tr>
 <tr>
+<td colspan="2" valign="top">
+
+<h3>MailSky</h3>
+
+<img src="https://img.shields.io/badge/EMAIL_COMMUNICATIONS-DC2626?style=flat-square" />
+
+A business email communication platform designed to support
+transactional messaging, email-based authentication,
+and promotional communications.
+
+- Transactional Email
+- Email OTP & Authentication
+- Promotional Email
+- Business Notifications
+- Business Email Communications
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <h3>Enterprise Software</h3>
