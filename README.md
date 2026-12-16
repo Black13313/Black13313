@@ -145,11 +145,11 @@ and deliver meaningful long-term value.
 
 ### Backend & API Engineering
 
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,php,java&perline=8&theme=dark" alt="Backend Technologies" />
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,php,java,python,dotnet&perline=8&theme=dark" alt="Backend Technologies" />
 
 <br/><br/>
 
-`Node.js` `NestJS` `Express.js` `PHP` `Java`
+`Node.js` `NestJS` `Express.js` `PHP` `Java` `Python` `.NET`
 
 `REST API` `WebSocket` `Socket.IO`
 
@@ -165,7 +165,7 @@ and deliver meaningful long-term value.
 
 `MySQL` `PostgreSQL` `MongoDB` `Redis`
 
-`SQL` `Database Architecture`
+`SQL` `ORM` `Database Architecture`
 
 `Backup & Recovery` `Data Optimization`
 
