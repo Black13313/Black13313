@@ -299,6 +299,10 @@ and promotional communications.
 - Business Notifications
 - Business Email Communications
 
+<a href="https://mailsky.fun/">
+  <img src="https://img.shields.io/badge/EXPLORE_MAILSKY-EF4444?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore MailSky" />
+</a>
+
 </td>
 </tr>
 <tr>
